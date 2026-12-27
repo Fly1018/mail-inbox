@@ -1,0 +1,19 @@
+{
+  "name": "mail-inbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "QQ mail inbox for SiYuan",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/run-tests.mjs"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "postal-mime": "^4.2.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "nodemailer": "^10.6.6"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "mail-inbox",
+  "author": "Z",
+  "url": "https://github.com/Fly1018/mail-inbox",
+  "version": "0.1.0",
+  "minAppVersion": "3.9.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "desktop-window"
+  ],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Mail Inbox",
+    "zh-CN": "邮件收件箱"
+  },
+  "description": {
+    "default": "Read a QQ mailbox inside SiYuan: incremental IMAP sync, inbox list, preview and attachments.",
+    "zh-CN": "在思源里收取和阅读 QQ 邮箱：IMAP 增量同步、收件箱列表、正文预览与附件。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "funding": {
+    "custom": []
+  },
+  "keywords": [
+    "mail",
+    "inbox",
+    "qq",
+    "imap",
+    "邮件",
+    "收件箱"
+  ]
+}

@@ -1,0 +1,31 @@
+import { build } from "esbuild";
+
+await build({
+    entryPoints: ["src/main.js"],
+    bundle: true,
+    format: "cjs",
+    platform: "node",
+    target: "node20",
+    outfile: "index.js",
+    external: [
+        "siyuan",
+        "tls",
+        "net",
+        "crypto",
+        "fs",
+        "path",
+        "stream",
+        "util",
+        "events",
+        "zlib",
+        "os",
+        "url",
+        "buffer",
+        "dns",
+        "child_process",
+        "http",
+        "https",
+    ],
+    legalComments: "none",
+    logLevel: "info",
+});
